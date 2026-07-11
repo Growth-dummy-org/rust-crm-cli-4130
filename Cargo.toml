@@ -1,0 +1,6 @@
+[package]
+name = "rust-crm-cli-4130"
+version = "0.1.2"
+edition = "2021"
+
+[dependencies]
